@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Law Learning Studio</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f1f5f9;
+  color: #183047;
+}
+header {
+  background: #10243d;
+  color: white;
+  padding: 65px 20px;
+  text-align: center;
+}
+header h1 { font-size: 38px; }
+header p { color: #d8e4f0; }
+main {
+  max-width: 1100px;
+  margin: auto;
+  padding: 30px 20px;
+}
+.courses {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 22px;
+}
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 5px 20px #00000012;
+}
+a.button {
+  display: inline-block;
+  padding: 12px 20px;
+  background: #183e65;
+  color: white;
+  border-radius: 7px;
+  text-decoration: none;
+}
+a.button:hover { background: #285e91; }
+.status { color: #64748b; }
+footer {
+  text-align: center;
+  padding: 28px;
+  background: #10243d;
+  color: white;
+}
+</style>
+</head>
+<body>
+<header>
+  <h1>⚖ Law Learning Studio</h1>
+  <p>Learn · Interpret · Apply · Argue</p>
+  <h3>Dr. Ramanya Gayathri M.</h3>
+  <p>Interactive Legal Education</p>
+</header>
+<main>
+  <h2>Explore Your Courses</h2>
+  <div class="courses">
+    <div class="card">
+      <h2>📚 Law of Contracts</h2>
+      <p>Explore contracts through case studies,
+      quizzes and legal simulations.</p>
+      <a class="button" href="Contracts/index.html">
+        Explore Course
+      </a>
+    </div>
+    <div class="card">
+      <h2>⚖ Labour Law</h2>
+      <p>Industrial Relations, workers' rights,
+      occupational health and safety.</p>
+      <p class="status">Coming Soon</p>
+    </div>
+    <div class="card">
+      <h2>🏛 Specific Relief Act</h2>
+      <p>Specific performance, injunctions
+      and judicial remedies.</p>
+      <p class="status">Coming Soon</p>
+    </div>
+    <div class="card">
+      <h2>💻 AI and Law</h2>
+      <p>Artificial intelligence and emerging
+      legal challenges.</p>
+      <p class="status">Coming Soon</p>
+    </div>
+  </div>
+</main>
+<footer>
+  Designed for Interactive Legal Education
+  | Dr. Ramanya Gayathri M.
+</footer>
+</body>
+</html>
