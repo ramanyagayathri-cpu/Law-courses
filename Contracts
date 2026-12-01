@@ -1,0 +1,17 @@
+# Law Learning Studio
+Static site (HTML/CSS/JS). No backend. Works on GitHub Pages.
+## Structure
+index.html · assets/style.css · assets/app.js · contracts/index.html · contracts/data.js · .nojekyll
+## Deploy on GitHub Pages
+1. Create a GitHub account and click **New repository**. Name it e.g. `law-learning-studio`, set Public, create.
+2. Unzip this project. On the repo page click **Add file → Upload files** and drag in the *contents* (index.html, assets, contracts, README.md, .nojekyll), not the parent folder. Click **Commit changes**.
+   (Command line: `git init && git add . && git commit -m "Initial" && git branch -M main && git remote add origin <repo-url> && git push -u origin main`.)
+3. Go to **Settings → Pages**. Under Source choose **Deploy from a branch**, branch `main`, folder `/ (root)`, Save.
+4. After 1–2 minutes the site is at `https://<username>.github.io/law-learning-studio/`.
+## Edit content
+Open `contracts/data.js`, change questions, options (`o`), correct index (`a`, starting at 0) and explanations (`w`). Escape room time is `time` in seconds.
+## Add a course
+Copy `contracts/` to e.g. `torts/`, edit `data.js` (change `id` and `title`), then add a card in the root `index.html`.
+## Legal accuracy
+No statutory materials were attached, so provisions are paraphrased from the Indian Contract Act, 1872 (ss. 2(h), 4, 5, 7, 8, 10, 11, 15, 19, 25(2), 56, 68, 73) and two cited cases. Verify all against your own materials/the bare act before teaching. Scenarios and the moot are hypothetical.
+
